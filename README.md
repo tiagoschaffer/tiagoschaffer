@@ -22,7 +22,7 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts&theme=dark" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=csharp,js,ts&theme=dark" alt="Languages"/>
 
 **Backend & Databases**
 
